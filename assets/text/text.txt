@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    This is my comfort bow build in Monster Hunter World, I got the idea of this build in a <a id="tds" href="https://youtu.be/uWr6i3hVsgc?si=bde8Pq90sW-zYTEY" target="_blank">youtube video</a>, after that My OCD kicks in and told to myself "I can make it better". 
+What I can say about the build is that it prioritize comfort above all and so this wont be a sweat build making the heath bar oscillating back and forth for damage nor uses dash juice every f*cking time although you could if you want, just edit the decoration.
+
+
+If you saw the <a href="#tds">video</a> linked above, the build is True Critical Element with Safi'jiva's Bow Awakening, that way we can use only three piece of Silver Rathalos; but there is also <a href="https://monsterhunterworld.wiki.fextralife.com/Azure+Age+Alpha+++Set" target="_blank">Azure Age</a> with better skills for Bow and thought of a two piece set that would fit on it, Namielle comes to mind but the activation requirement isn't ideal, that's why I used <a href="https://monsterhunterworld.wiki.fextralife.com/Alatreon+Alpha+++Armor+Set" target="_blank">Alatreon</a> two piece instead because it have some merits of using it for comfort in mind so that we can have True Critical Element and Element Conversion.
+
+The useful skills that comes with the set are:
+<ul>
+    <li>Health Boost of which is a staple for every MR build</li>
+    <li>Attack Boost for that +5% affinity</li>
+    <li>Dragon Resistance this will negate dragon blights, we do elemental after all</li>
+    <li>Weakness Exploit as usual</li>
+    <li>Constitution 2 so we can either sweat this or comfort</li>
+    <li>Slinger Capacity 3 this is handy for a well timed two consecutive wall bangs</li>
+</ul> 
+armor skill image
+<!-- should be side by side on big screen together with the list above -->
+
+armor set image
+<!-- should be side by side on big screen together with the paragraph below with same layout as above(reverse this ig) -->
+As you can see, We are also using <a href="https://monsterhunterworld.wiki.fextralife.com/Master%27s+Charm+V" target="_blank">Master's Charm V</a> for talisman, this would be convenient to use because of Expert 4 that we got for free, there is also enough one slot for elemental attack as well
+
+Now that we have the core skills of the build, this is where we separate ways because the skills I included here are attainable with no RNG involved, what I do have and uses are the following:
+
+One Mighty Bow - got mine on Name's Lavasioth quest
+Three Physique/Refresh 4 - got the first one on a SoS of Viper Tobi-Kadachi MR 2 quest, the other two is on Day of Ruin
+One Geology - for Guiding Lands purposes otherwise it would be Fortify also good on Guiding Lands
+</body>
+</html>
